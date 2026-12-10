@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, my name is Andre. I love Pokemon, and I'm a first-year university student at Leeds Beckett University.👋
 
 <!--
 **AndreT50/AndreT50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
